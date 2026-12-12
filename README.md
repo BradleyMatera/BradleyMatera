@@ -22,9 +22,9 @@
 <tr>
 <td width="70%" valign="top">
 
-<p>I usually just call myself a <strong>developer</strong>.</p>
+<p>I usually just call myself a <strong>developer</strong>. My current work is in enterprise systems support at Helm Group, where I help keep the applications, reporting, and business workflows behind construction operations working.</p>
 
-<p>I am strongest at taking an idea and pushing it toward a complete, usable experience. That can mean a frontend, API, authentication, database, deployment, cloud services, automation, or whatever else the project needs to work end to end.</p>
+<p>I am strongest at taking a problem and working it through to a usable result. In my current role, that means troubleshooting enterprise applications, investigating SQL and Crystal Reports issues, documenting workflows, and looking for practical ways to improve them. In my development work, it can mean a frontend, API, database, cloud deployment, or automation.</p>
 
 <p>I use AI heavily as part of that process. I use it to research, prototype, generate code, debug, compare approaches, write tests, and move through unfamiliar systems faster. I still make the product decisions, test the result, change what does not work, and learn the system as I go.</p>
 
@@ -37,7 +37,7 @@
   <img src="https://raw.githubusercontent.com/BradleyMatera/gatsby-starter-minimal-blog/master/static/brand/bradley-matera-portrait.webp" width="220" alt="Bradley Matera" />
   <br />
   <strong>Bradley Matera</strong><br />
-  <sub>Developer · Davis, Illinois</sub>
+  <sub>ERP Support Specialist at Helm Group · Developer · Davis, Illinois</sub>
 </td>
 </tr>
 </table>
