@@ -22,22 +22,22 @@
 <tr>
 <td width="70%" valign="top">
 
-<p>I usually just call myself a <strong>developer</strong>. My current work is in enterprise systems support at Helm Group, where I help keep the applications, reporting, and business workflows behind construction operations working.</p>
+<p>I'm Brad, a <strong>full-stack developer</strong> in northern Illinois. I build web applications, work with cloud infrastructure, and experiment with AI tools I can run on my own hardware.</p>
 
-<p>I am strongest at taking a problem and working it through to a usable result. In my current role, that means troubleshooting enterprise applications, investigating SQL and Crystal Reports issues, documenting workflows, and looking for practical ways to improve them. In my development work, it can mean a frontend, API, database, cloud deployment, or automation.</p>
+<p>Scout started with a question: could a small server answer questions about my projects using the actual repositories? With Convo-AI, I wanted to see how much of a voice assistant I could run locally.</p>
 
-<p>I use AI heavily as part of that process. I use it to research, prototype, generate code, debug, compare approaches, write tests, and move through unfamiliar systems faster. I still make the product decisions, test the result, change what does not work, and learn the system as I go.</p>
+<p>I also support ERP applications at Helm Group. I used to work on roofs and deliver materials to job sites. Now I get to see how the same jobs show up in reports, accounting, and project management software.</p>
 
-<p><strong>I do not treat AI-generated implementation as proof that I personally have senior-level depth in every technology inside a repository.</strong></p>
+<p><strong>I like following a problem all the way through the system.</strong></p>
 
-<p>I have built a lot of software, but many of those builds started because I wanted to see whether I could make the entire thing work, not because I was already an expert in every layer.</p>
+<p>I use AI to prototype, debug, and write tests. Some of my most useful lessons have come from looking at what the software actually did after all the tests passed.</p>
 
 </td>
 <td width="30%" align="center" valign="middle">
   <img src="https://raw.githubusercontent.com/BradleyMatera/gatsby-starter-minimal-blog/master/static/brand/bradley-matera-portrait.webp" width="220" alt="Bradley Matera" />
   <br />
   <strong>Bradley Matera</strong><br />
-  <sub>ERP Support Specialist at Helm Group · Developer · Davis, Illinois</sub>
+  <sub>Full-stack Developer · ERP Support Specialist · Davis, Illinois</sub>
 </td>
 </tr>
 </table>
@@ -59,6 +59,18 @@
 </p>
 
 <details open>
+<summary><strong>ERP Support Specialist · Helm Group</strong></summary>
+<br />
+
+**Freeport, IL · September 2026 → Present**
+
+- Troubleshoot Trimble Viewpoint Vista and related applications for construction, accounting, and project teams.
+- Use SQL and SAP Crystal Reports to trace discrepancies between reports and source data.
+- Document fixes and explore ways to automate repetitive tasks with Microsoft Copilot Studio.
+
+</details>
+
+<details open>
 <summary><strong>☁️ Cloud Support Engineer Intern · Amazon Web Services</strong></summary>
 <br />
 
@@ -77,7 +89,7 @@
 </details>
 
 <details>
-<summary><strong>🧩 Junior Frontend Developer / Freelance Contributor · CIRIS Ethical AI</strong></summary>
+<summary><strong>🧩 Junior Frontend Developer / Open Source Contributor · CIRIS Ethical AI</strong></summary>
 <br />
 
 **Remote · October 2024 → June 2025**
@@ -87,7 +99,7 @@
 </p>
 
 - Ran the project locally and improved onboarding/setup documentation, including environment notes and JWT guidance.
-- Contributed small code updates through merged pull requests, including token-verification logging, lint fixes, and clearer error messages.
+- Submitted 10 pull requests to CIRISNode. Seven were merged, including work on authentication, logging, and error handling.
 - Created Docker Compose configuration for local development and documented larger improvements through GitHub Issues.
 - Worked with AI-assisted coding workflows, debugging, deployment troubleshooting, API integrations, and an existing codebase.
 
@@ -101,7 +113,7 @@
 <summary><strong>🧭 Earlier professional background</strong></summary>
 <br />
 
-Before moving into technology full time, I worked in facilities, case management, animal care, roofing/construction, and the U.S. Army. Those jobs gave me a lot of experience with documentation, safety, customer/client communication, operational follow-through, learning established processes, and staying calm when something goes wrong.
+Before moving into technology full time, I worked in case management, animal care, roofing/construction, and the U.S. Army. Those jobs gave me a lot of experience with documentation, safety, customer/client communication, operational follow-through, learning established processes, and staying calm when something goes wrong.
 
 My Army service included medical support in training environments and combat operations as a Healthcare Specialist / Combat Medic with the 82nd Airborne Division.
 
@@ -143,7 +155,7 @@ Built a React and Express community MVP with profiles, events, messaging, and fo
 
 An embeddable JavaScript recruiter assistant with a Node.js/Express backend. The project explores a GitHub-synced knowledge base, grounded-first answers, retrieval, multi-provider LLM routing/failover, response validation, caching, analytics, and small-compute AI system design.
 
-This is one of my largest **AI-assisted experimental projects**. I use it to learn and test system design ideas, not to claim that I independently invented or mastered every implementation technique inside it.
+I use this **AI-assisted experiment** to investigate what happens when retrieval misses a source, a provider fails, or an answer sounds convincing but gets the project details wrong.
 
 <p align="center">
   <a href="https://bradleymatera.github.io/ProjectHub/"><img src="https://raw.githubusercontent.com/BradleyMatera/BradleyMatera/main/assets/readme/action-live.svg" width="290" alt="Open live project" /></a>
