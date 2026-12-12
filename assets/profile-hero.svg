@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-  <title id="title">Bradley Matera — Developer</title>
+  <title id="title">Bradley Matera — Full-Stack Developer</title>
   <desc id="desc">Animated developer profile banner with moving gradient, code lines, and connected nodes.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
@@ -66,9 +66,9 @@
     <rect x="66" y="169" width="480" height="4" rx="2" fill="url(#accent)">
       <animate attributeName="width" values="180;480;180" dur="7s" repeatCount="indefinite"/>
     </rect>
-    <text x="66" y="218" fill="#58a6ff" font-size="29" font-weight="600">Developer</text>
-    <text x="66" y="260" fill="#c9d1d9" font-size="20">I turn ideas into complete, usable software experiences.</text>
-    <text x="66" y="303" fill="#7ee787" font-size="17">web  •  cloud  •  automation  •  support  •  AI-assisted development</text>
+    <text x="66" y="218" fill="#58a6ff" font-size="29" font-weight="600">Full-Stack Developer</text>
+    <text x="66" y="260" fill="#c9d1d9" font-size="20">I build web apps, cloud services, and local AI tools.</text>
+    <text x="66" y="303" fill="#7ee787" font-size="17">React  •  Node.js  •  AWS  •  SQL  •  ERP support  •  automation</text>
   </g>
 
   <g transform="translate(865 150)" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15">
