@@ -333,7 +333,7 @@ I write about things I am building, learning, testing, and changing my mind abou
 - [The Test Suite Was Green. Scout Was Still Wrong.](https://dev.to/bradleymatera/the-test-suite-was-green-scout-was-still-wrong-f48)
 - [Switching LLMs Mid-Task Is Not as Seamless as It Looks](https://dev.to/bradleymatera/switching-llms-mid-task-is-not-as-seamless-as-it-looks-2cm3)
 - [I&#39;m Building Free AI on a VM That Barely Qualifies as a Computer](https://dev.to/bradleymatera/im-building-free-ai-on-a-vm-that-barely-qualifies-as-a-computer-342)
-- [Are AI Models Hardwired to Fail?](https://dev.to/bradleymatera/are-ai-models-hardwired-to-fail-2741)
+- [Are AI Models Hardwired to Fail? What the Evidence Actually Says](https://dev.to/bradleymatera/are-ai-models-hardwired-to-fail-2741)
 - [How I Built ProjectHub: An Embeddable AI Recruiter Assistant That Runs on Free Tiers](https://dev.to/bradleymatera/how-i-built-projecthub-an-embeddable-ai-recruiter-assistant-that-runs-on-free-tiers-bif)
 <!-- BLOG-POST-LIST:END -->
 
